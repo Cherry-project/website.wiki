@@ -103,6 +103,8 @@ A l’arrivée de l’enfant dans un « batiment », les icones des rubriques so
 
 ## A développer (suggestions)
 
+Vérifier l'apparence du site sur différents écrans/navigateurs
+
 Dans les pages internes de la partie enfant :
 * Remanier le code pour intégrer des animations (harmoniser avec la page d’accueil).
 * Permettre un chat dans une fenêtre interne (type google ou facebook)
