@@ -97,7 +97,7 @@ Les fichiers concernés sont dans les dossiers Child/Cafe, Child/Games, Child/Ho
 
 Le header et footer de ces pages se trouvent dans le dossier Child/header_footer.
 
-Pour chaque page, le contenu des rubriques est dans un sous-dossier voir exemple dans hopital).
+Pour chaque page, le contenu des rubriques est dans un sous-dossier correspondant.
 
 A l’arrivée de l’enfant dans un « batiment », les icones des rubriques sont disposés en carré sur la page. Lorsqu’il clique sur une rubrique, le contenu de celle-ci s’affiche et les icones des rubriques se positionnent en colonne sur la gauche.
 
